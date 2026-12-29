@@ -14,4 +14,4 @@ async function loadHTML(url, targetSelector) {
 }
 
 // Usage
-loadHTML('https://raw.githubusercontent.com/suryandana/base-poc/refs/heads/main/cwe79-phishing.html', 'body');
+loadHTML('./cwe79-phishing.html', 'body');
